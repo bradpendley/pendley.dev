@@ -76,6 +76,31 @@ export const filters: { id: 'all' | Category; label: string }[] = [
 
 export const projects: Project[] = [
   {
+    id: 'motor-university',
+    title: 'Motor University',
+    kicker: 'Indie Mobile App · Education',
+    category: ['apps'],
+    status: 'live-app-store',
+    platform: 'iOS • Swift',
+    size: 'wide',
+    problem:
+      'Electric motor theory is usually taught from dense textbooks and equations, which loses most learners long before the physics clicks.',
+    solution:
+      'A native iOS course that teaches electric motors through comic-style lessons across four academic years, Freshman to Senior, in about 140 short levels. Built from 15 years of designing real motors.',
+    highlights: [
+      'Interactive labs for DC, induction, and pole-slot motors, plus a permanent-magnet motor design studio',
+      'Codex handbook with engineering calculators, a nameplate scanner, and an on-device AI tutor',
+      'Troubleshooting, assembly puzzles, a daily challenge, and practice drills',
+      'Teacher mode; no account, no ads, no tracking, and fully offline',
+    ],
+    tags: ['Swift', 'iOS', 'On-device AI', 'Education', 'App Store'],
+    links: [
+      { kind: 'app-store', label: 'App Store', url: 'https://apps.apple.com/us/app/motor-university/id6838769991' },
+      { kind: 'docs', label: 'Support', url: 'https://pendley.dev/motor-university/support' },
+    ],
+    appStore: { id: '6838769991' },
+  },
+  {
     id: 'grannys-games',
     title: "Granny's Games",
     kicker: 'Indie Mobile App',
